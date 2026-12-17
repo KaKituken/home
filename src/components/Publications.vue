@@ -11,8 +11,8 @@ const publications = [
   {
     title: "WorldSculpt: Generating Compositional Worlds from Grounded Videos",
     authors: "Muyao Niu, <strong>Jixuan He</strong>, Ruihan Yu, Lian Fu, Yonghao Yu, Zheng-Hui Huang, Yifan Zhan, Fengbo Lan, Yongtao Ge, Yinqiang Zheng, Kaipeng Zhang, Zhixiang Wang",
-    journal: "Technical Report",
-    year: 2026,
+    journal: "ICLR",
+    year: 2027,
     preview: `${import.meta.env.BASE_URL}assets/WorldSculpt.webp`,
     arxiv: "https://arxiv.org/abs/2609.05416",
     code: "https://github.com/AlayaLab/WorldSculpt",
